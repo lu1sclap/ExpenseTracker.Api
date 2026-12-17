@@ -35,7 +35,9 @@ ExpenseTracker.Api/
 
 ```powershell
 # 建立使用傳統 Controller 架構的 Web API 專案
-dotnet new webapi -n ExpenseTracker.Api --use-controllers
+dotnet new webapi -n ExpenseTracker.Api --use-controllers -f net8.0
+cd ExpenseTracker.Api
+
 cd ExpenseTracker.Api
 
 # 建立 Visual Studio 方案檔 (.sln) 並加入專案
