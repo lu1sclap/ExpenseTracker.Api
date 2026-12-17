@@ -93,7 +93,8 @@ docker ps
 
 ```powershell
 # 安裝全域 EF CLI 工具（若尚未安裝）
-dotnet tool install --global dotnet-ef
+dotnet tool install --global dotnet-ef --version 8.*
+
 
 # 產生初始資料表與種子資料的遷移腳本
 dotnet ef migrations add InitialCreate
