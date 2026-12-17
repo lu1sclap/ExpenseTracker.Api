@@ -42,8 +42,6 @@ ExpenseTracker.Api/
 dotnet new webapi -n ExpenseTracker.Api --use-controllers -f net8.0
 cd ExpenseTracker.Api
 
-cd ExpenseTracker.Api
-
 # 建立 Visual Studio 方案檔 (.sln) 並加入專案
 dotnet new sln -n ExpenseTracker
 dotnet sln add ExpenseTracker.Api.csproj
