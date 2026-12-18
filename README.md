@@ -1,6 +1,9 @@
-# ExpenseTracker.Api - ASP.NET Core 實戰學習紀錄
+# ExpenseTracker.Api 
 
-本專案是為了突破過去在 ASP.NET Framework 高度依賴公司封裝 `.dll` 的開發限制，從零開始親手建構的現代 **ASP.NET Core Web API** 練習專案。透過「個人記帳與預算管理 API」實踐分層架構、依賴注入（DI）、Entity Framework Core 與 Docker 容器化資料庫。
+ASP.NET Core 實戰學習紀錄
+
+本專案是為了突破過去在 ASP.NET Framework 高度依賴公司封裝 `.dll` 的開發限制，從零開始親手建構的現代 **ASP.NET Core Web API** 練習專案。
+透過「個人記帳與預算管理 API」實踐分層架構、依賴注入（DI）、Entity Framework Core 與 Docker 容器化資料庫。
 
 ## 專案需求
 建立「分類 (Category)」與「消費紀錄 (Transaction)」的 CRUD API（例如：餐飲、交通；金額、日期、備註）。
@@ -32,8 +35,6 @@ ExpenseTracker.Api/
 ```
 
 ---
-
-## 🛠️ 從 0 到 1 實作指令全紀錄
 
 ### 1. 建立 Web API 專案與 Visual Studio 方案檔
 
