@@ -79,4 +79,28 @@ public class CategoryService : ICategoryService
             category.Id, category.Name, category.Type);
     }
 
+    public async Task<CategoryResponse?> DeleteCategoryAsync(int id)
+    {
+        var entity = await _context.Categories.FirstOrDefaultAsync(t => t.Id == id);
+        if (entity == null)
+        {
+            return null;
+        }
+
+        // 檢查是否有交易明細正在使用此分類
+        var hasTransactions = await _context.Transactions
+            .AnyAsync(t => t.CategoryId == id);
+
+        if (hasTransactions)
+        {
+            throw new InvalidOperationException("此分類底下已有交易明細，無法刪除。");
+        }
+
+        _context.Categories.Remove(entity);
+        await _context.SaveChangesAsync();
+
+        return new CategoryResponse(
+        entity.Id, entity.Name, entity.Type);
+    }
+
 }

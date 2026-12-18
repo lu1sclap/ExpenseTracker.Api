@@ -8,4 +8,5 @@ public interface ICategoryService
     Task<CategoryResponse> CreateCategoryAsync(CreateCategoryRequest request);
 
     Task<CategoryResponse?> UpdateCategoryAsync(int id,UpdateCategoryRequest request);
+    Task<CategoryResponse?> DeleteCategoryAsync(int id);
 }

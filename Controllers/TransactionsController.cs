@@ -42,4 +42,16 @@ public class TransactionsController : ControllerBase
         
         return Ok(updated);
     }
+    [HttpDelete("{id}")]
+    public async Task<IActionResult> Delete(int id)
+    {
+        var deleted = await _transactionService.DeleteTransactionAsync(id);
+
+        if (deleted == null)
+        {
+            return NotFound($"找不到 ID 為 {id} 的消費紀錄");
+        }
+
+        return Ok(deleted);
+    }
 }
