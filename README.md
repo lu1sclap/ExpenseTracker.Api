@@ -109,4 +109,4 @@ dotnet ef database update
 dotnet run
 ```
 
-啟動後前往 `https://localhost:7073/swagger` 即可透過網頁介面測試各支 API 端點。
+啟動後前往 `https://localhost:7008/swagger` 即可透過網頁介面測試各支 API 端點。
